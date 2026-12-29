@@ -1,0 +1,30 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated audio and intermediate text
+speech.wav
+speech.txt
+*.log
+
+# Downloaded speech recognition models / synthesis binaries
+vosk-model*/
+piper/
+*.onnx
+*.onnx.json
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets if introduced later
+.env
+.env.*
+!.env.example
+
+secrets.py
