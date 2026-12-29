@@ -1,0 +1,56 @@
+[
+  {
+    "id": "amyDemo",
+    "type": "tab",
+    "label": "Amy local LED",
+    "disabled": false,
+    "info": "Monitor the light topic on localhost."
+  },
+  {
+    "id": "brokerLocal",
+    "type": "mqtt-broker",
+    "name": "Loopback only",
+    "broker": "127.0.0.1",
+    "port": "1883",
+    "clientid": "",
+    "autoConnect": true,
+    "usetls": false,
+    "protocolVersion": "4",
+    "keepalive": "60",
+    "cleansession": true
+  },
+  {
+    "id": "lightIn",
+    "type": "mqtt in",
+    "z": "amyDemo",
+    "name": "Light",
+    "topic": "IoT_2ESI_VA/light",
+    "qos": "1",
+    "datatype": "utf8",
+    "broker": "brokerLocal",
+    "x": 130,
+    "y": 100,
+    "wires": [
+      [
+        "lightOut"
+      ]
+    ]
+  },
+  {
+    "id": "lightOut",
+    "type": "debug",
+    "z": "amyDemo",
+    "name": "Light payload",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": true,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "payload",
+    "statusType": "msg",
+    "x": 390,
+    "y": 100,
+    "wires": []
+  }
+]

@@ -1,0 +1,4 @@
+vosk
+sounddevice
+requests
+paho-mqtt>=2,<3
